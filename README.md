@@ -15,9 +15,7 @@ Here are some ideas to get you s🧑🏻‍💻tarted:
 - ⚡ Fun fact: ...
 -->
 
-This is mouweng, a software engineer at Bytedance working on edge inference 👨🏻‍💻
-
-I graduated from ZJU and previously interned at Tencent 🎓
+I'm mouweng. I'm currently building AI agents and previously worked on on-device inference. 👨🏻‍💻
 
 - 📟 苹果全家桶无脑粉丝
 - 📷 一个风光摄影爱好者
